@@ -1,0 +1,7 @@
+<h2>Voting Results</h2>
+<ul>
+{% for v in votes %}
+  <li>{{ v.name }} voted for {{ v.candidate }}</li>
+{% endfor %}
+</ul>
+<a href="/logout">Logout</a>

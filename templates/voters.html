@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>Voters</title></head>
+<body>
+<h2>Voters List</h2>
+
+<ul>
+{% for v in voters %}
+  <li>
+    <a href="{{ v.linkedin }}" target="_blank">{{ v.name }}</a>
+  </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
